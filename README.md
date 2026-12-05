@@ -10,7 +10,6 @@
 
 <p align="left">- 👨‍💻 I’m currently working on web development technologies like JavaScript, React etc.<br>- 📚 I’m currently learning everything about Frontend and Backend technologies 😅<br>- 💪🏼 Future Goals: Learn more technologies, Never stop creating new ideas.<br>- ⚡ Fun fact: I love to play pool 🎱.</p>
 
-###
 
 <div data-importer="techs" align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
